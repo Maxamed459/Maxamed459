@@ -11,9 +11,6 @@ I build web and mobile applications along with the backend systems that power th
 **[SomaliGuide](https://github.com/Maxamed459/AI-Engineering-Practice-Projects/tree/SomaliGuide)**
 Somali tourism and travel assistant Chatbot.
 
-**[Pharmacy Shop App](https://github.com/Maxamed459/Pharmacy-shop-app)**
-An application for managing a pharmacy shop, including products, inventory, and sales.
-
 **[Bixi Dhiig](https://github.com/Maxamed459/Bixi-Dhiig)**
 A platform that connects blood donors with people who need blood.
 
@@ -23,8 +20,8 @@ An app for facility services, making it easier to request, manage, and track ser
 **[IibX E-commerce](https://github.com/Maxamed459/IibX_e-commerce)**
 A full-featured online store with product browsing, cart, and ordering.
 
-**[PyTorch CNN Image Classification](https://github.com/Maxamed459/PyTorch-CNN-Image-Classification-Model)**
-A convolutional neural network built with PyTorch to classify images.
+**[Pharmacy Shop App](https://github.com/Maxamed459/Pharmacy-shop-app)**
+An application for managing a pharmacy shop, including products, inventory, and sales.
 
 ## Links
 
