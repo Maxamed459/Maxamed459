@@ -8,6 +8,9 @@ I build web and mobile applications along with the backend systems that power th
 
 ## Featured Projects
 
+**[SomaliGuide](https://github.com/Maxamed459/AI-Engineering-Practice-Projects/tree/SomaliGuide)**
+Somali tourism and travel assistant Chatbot.
+
 **[Pharmacy Shop App](https://github.com/Maxamed459/Pharmacy-shop-app)**
 An application for managing a pharmacy shop, including products, inventory, and sales.
 
